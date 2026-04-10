@@ -1,0 +1,476 @@
+/*page d'accueil */
+* {
+    box-sizing: border-box;
+}
+
+section {
+    color: #faf9f8;
+    padding: 10px;
+    font-size: larger;
+    margin-top: 0;
+
+}
+
+p a {
+    text-decoration: none;
+    background-color: #363536;
+    font-style: normal;
+    display: inline-block;
+
+
+}
+
+p {
+    text-align: left;
+    margin-left: 30px;
+}
+
+a {
+    text-align: left;
+    text-decoration: none;
+    color: white;
+
+
+}
+
+h1,
+h2 {
+    font-family: sans-serif;
+    font-size: xx-large;
+    text-align: left;
+
+
+}
+
+h1 {
+    color: #363536;
+    margin-left: 60px;
+    padding-top: 20px;
+}
+
+ol {
+    margin-left: 50px;
+}
+
+nav a {
+
+    text-decoration: none;
+
+    color: white;
+
+}
+
+nav li {
+    display: inline-block;
+    padding-right: 40px;
+
+
+}
+
+nav ul {
+    list-style: none;
+    padding: 0;
+}
+
+.citation {
+    text-align:left;
+    padding: 0;
+    margin: 0;
+
+}
+
+.bouton {
+    color: #faf9f8;
+    margin: 0;
+    padding: 10px;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.bouton:hover {
+    background-color: #967986;
+    text-decoration: underline;
+}
+
+.actuel {
+    border-bottom: 1px solid;
+}
+
+.container {
+    width: 100%;
+    max-width: 1200px;
+    margin:0 auto;
+}
+
+.logo {
+    font-size: 2.5rem;
+    text-decoration: none;
+    color: #f5f5f2;
+    font-weight: 600;
+    margin: 0;
+    font-style: normal;
+    text-align: left;
+}
+
+.logo span {
+    color: #363536;
+    text-transform: uppercase;
+    font-size: 4.5rem;
+}
+
+body {
+    line-height: 1.5;
+    margin: 0;
+    padding: 0;
+    background-image: url(../img/background.jpg);
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+
+/*---------------------------------------------*/
+/* --  HEADER ET FOOTER -- */
+
+footer {
+    background-color: #a0a3b7;
+    text-align: center;
+    padding: 10px;
+    color: #f3f5ef;
+
+}
+
+header {
+
+    background-color: #a0a3b7;
+    text-align: left;
+    padding: 0px;
+    margin: 0px;
+    border: #363536 solid;
+    color: #f3f5ef;
+
+}
+.liste-sans-style{
+    padding: 0;
+    list-style-type: none;
+}
+
+/*-----------------------------------------------*/
+/*-- POSITIONNEMENT --*/
+
+aside{
+	padding: 20px;
+	margin-top: 30px;
+}
+.flex-cote
+{
+    display: flex;
+	justify-content: space-between;
+	align-items: center;
+}
+.flex-colonnes{
+	display: flex;
+  flex-wrap: wrap;
+	justify-content:space-around;
+    
+}
+
+.col-66{width: 66.6%;}
+#sec-produits{
+    margin: 20px;
+}
+/*banniere accueil*/
+.banniere-accueil {
+    background-size: cover;
+    background-position: top left;
+    background-repeat: no-repeat;
+    padding: 60px 20px;
+    justify-content: center;
+    color: white;
+    font-size: 40px;
+    align-items: center;
+    text-align: center;
+    margin: 0;
+    background-image: url(../img/tic2.jpg);
+}
+
+.banniere-accueil a {
+    background-color: #363536;
+    font-size: large;
+    margin-top: 20px;
+}
+
+.banniere-accueil h1 {
+    font-size: 3.5rem;
+    font-style: normal;
+    font-family: sans-serif;
+    color: #faf9f8;
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+/*contacts* et banniere-contacts*/
+
+.contact-page {
+    background-image: url(../img/contacts.png);
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+
+.contact-page h1 {
+    color: #faf9f8;
+}
+
+.banniere-contacts {
+    background-image: url(../img/contact2.jpg);
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    padding: 150px 120px;
+    margin-bottom: 50px;
+}
+
+.banniere-contacts ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    text-align: center;
+    display: block;
+    color: white;
+}
+
+
+.banniere-contacts li {
+    padding-bottom: 20px;
+
+
+}
+
+.banniere-contacts a {
+    background-color: #363536;
+}
+
+
+
+/*nouvelles*/
+
+
+
+#sect-nouvelles,
+#sect-promos,
+#sect-silk {
+    background-color: #a0a3b7;
+    border: 1px solid #363536;
+    color: #faf9f8;
+    
+}
+.nouvelles-carte{
+    display: flex;
+    align-items:stretch;
+    justify-content: space-around;
+margin-bottom :150px;
+
+}
+
+
+.nouvelles-carte img{
+   width: 35%;
+   background-size: cover;
+   background-position: center;
+   background-repeat: no-repeat;
+    
+}
+.nouvelles-carte .carte {
+    max-width: 65%;   
+    width: 65%;
+    text-align: left; /* comme ton modèle */
+   
+}
+article p {
+    margin-top: 10px;
+
+}
+article .plus-det {
+    display: inline-block;
+    margin-top: 10px;
+    background-color: #333;
+    padding: 10px 15px;
+}
+
+
+.liste-liens li {
+    display: inline-block;
+    padding: 10px;
+
+
+}
+
+.liste-liens a {
+    background-color: #363536;
+    border: 3px solid #363536;
+    color: white;
+    text-decoration: none;
+    padding: 10px 10px;
+    margin: 10px 0px;
+
+}
+
+#sect-liens {
+    padding-bottom: 0px;
+}
+
+
+
+#sect-collections p {
+
+    color: #faf9f8;
+    font-size: larger;
+
+}
+
+#sect-collections li {
+    text-align: left;
+}
+
+#sect-collections h3 {
+    text-align: left;
+    margin-left: 0px;
+}
+
+.liste-utilisateurs {
+    padding: 0;
+    vertical-align: middle;
+}
+
+.liste-utilisateurs li {
+    margin-bottom: 10px;
+    padding: 40px;
+    display: block;
+    color: #fff;
+    background-color: #7c6763;
+
+}
+.nouvelles-carte h2 {
+    text-align: left;
+}
+
+#sect-nouvelles p,
+#sect-promos p,
+#sect-silk p {
+    text-align: left;
+    margin-top: 36px;
+}
+
+
+#sect-nouvelles .container,
+#sect-promos .container,
+#sect-silk .container {
+    margin: 0;
+    padding: 0;
+    
+}
+
+/* produits */
+
+
+.carte {
+    background-color: #a0a3b7;
+    border: 1px solid;
+    padding: 25px;
+    text-align: center;
+    max-width: 30%;
+  margin-bottom: 30px;
+}
+
+.carte img {
+
+    display: block;
+    
+}
+
+.carte div {
+    text-align: center;
+
+}
+.carte h1 {
+    text-align: right;
+    color: #363536;
+    
+}
+
+.carte h2 {
+    color: #363536;
+    text-align: center;
+    padding-right: 0;
+    margin-left: 0;
+font-size: xx-large;
+margin-bottom: 20px;
+
+}
+
+.carte p {
+    text-align: center;
+    display: block;
+    color: #faf9f8; 
+    margin-left: 0 ;
+    margin-bottom: 20px ;
+}
+
+.plus-det {
+    vertical-align: middle;
+    padding: 10px;
+    color: #fff;
+    background-color: #333;
+    border: 1px solid #7c6763;
+    margin-top: auto;
+}
+
+img {
+    width: 100%;
+    margin-right: 0px;
+}
+
+
+
+.fond-fonce{
+	background-color: rgb(2, 91, 91);
+	color: white;
+}
+
+/* tableaux produits */
+th, td{
+	border: 1px solid;
+	padding: 10px 20px;
+	text-align: center;
+}
+
+table{
+	border-collapse: collapse;
+	width: 80%;
+}
+
+thead th, tfoot th {
+	background-color:#8a8da1;
+	color: white;
+}
+
+tbody th{
+	background-color: #a0a3b7;
+	color: white;
+}
+
+tfoot tr{
+	background-color: #a1acf3;
+}
+/* Positionnement */
+
+.col-33{width: 33.3%;}
+
+/* video et map */
+
+video
+{
+    width: 50%;
+    justify-content: center;
+    display: flex;
+    
+}
